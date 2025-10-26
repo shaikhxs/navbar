@@ -1,0 +1,49 @@
+@font-face {
+    font-family: main;
+    src: url(/fonts/Poppins-SemiBold.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: main;
+    color: white;
+}
+
+.main {
+    height: 100vh;
+    width: 100vw;
+}
+
+.loginimg {
+    height: 100%;
+    width: 100%;
+    position: relative; /* ✅ important */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.loginimg picture img {
+    position: absolute; /* ✅ important */
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.loginform {
+    height: 400px;
+    width: 500px;
+    padding: 10px;
+    background: #955846; /* ✅ Glass background */
+    backdrop-filter: blur(8px); /* ✅ Works now */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    
+}
